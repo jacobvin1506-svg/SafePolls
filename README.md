@@ -2,7 +2,10 @@
 SafePolls is an Android app for Froyo through KitKat. It's for finding good images. (not NSFW)
 
 
-#About
+# About
+
+
+
 SafePolls is an Android app that lets you explore Safebooru, the SFW version of Rule34.
 
 It was born as a lightweight client to search and view posts, without ads or weird stuff.
